@@ -20,9 +20,8 @@ A simple and user-friendly bookmark management application that allows users to 
 
 1. Clone the repository:
 
- [  ```bash
-   git clone YOUR_REPOSITORY_LINK
-   ```](https://github.com/Kenny-dev-futa/Bookmark-Manager)
+ [ 
+   git clone (https://github.com/Kenny-dev-futa/Bookmark-Manager)
 
 2. Navigate to the project folder.
 
